@@ -1,0 +1,6 @@
+{
+  "name": "GEN Z CONNECT",
+  "description": "Une application de messagerie moderne inspirée de WhatsApp et Telegram, avec un splash screen animé, gestion de groupes privés et emojis personnalisés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
